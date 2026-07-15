@@ -36,4 +36,4 @@ python main.py
 - `README.md` : Documentation du projet.
 
 ## 👨‍💻 Auteur
-Développé par **damsirY**.
+Développé par **sofiane**.
